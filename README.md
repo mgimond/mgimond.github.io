@@ -11,33 +11,37 @@
 ## R Packages
 
 <table style="border-collapse: collapse; border: none; background: transparent;">
+  
 <tr style="border: none; background: transparent; padding: 8px;">
 <td width="90" style="border: none; background: transparent; padding: 8px;">
-
 <img src="assets/images/logo_tukeyedar.png" width="70">
-
 </td>
 <td style="border: none; background: transparent; padding: 8px;">
-
 <a href="https://mgimond.github.io/tukeyedar/"><strong>tukeyedar</strong></a><br>
 Exploratory data analysis tools inspired by John Tukey's visual and computational approaches
-
 </td>
 </tr>
 
 <tr style="border: none; background: transparent; padding: 8px;">
 <td width="90" style="border: none; background: transparent; padding: 8px;">
-
-<img src="assets/images/logo_mastrmind.png" width="70">
-
+<img src="assets/images/logo_tukeyedarbrush.png" width="70">
 </td>
 <td style="border: none; background: transparent; padding: 8px;">
-
-<a href="https://mgimond.github.io/mastRmind/"><strong>mastRmind</strong></a><br>
-An R implementation of the 1970's Mastermind peg board game
-
+<a href="https://mgimond.github.io/tukeyedarbrush/"><strong>tukeyedarBRUSH</strong></a><br>
+Provides interactive Shiny brushing tools built on top of <a href="https://mgimond.github.io/tukeyedar/">tukeyedar</a> for exploratory data analysis
 </td>
 </tr>
+
+<tr style="border: none; background: transparent; padding: 8px;">
+<td width="90" style="border: none; background: transparent; padding: 8px;">
+<img src="assets/images/logo_mastrmind.png" width="70">
+</td>
+<td style="border: none; background: transparent; padding: 8px;">
+<a href="https://mgimond.github.io/mastRmind/"><strong>mastRmind</strong></a><br>
+An R implementation of the 1970's Mastermind peg board game
+</td>
+</tr>
+
 </table>
 
 
