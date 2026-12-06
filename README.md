@@ -9,40 +9,38 @@
 + [Tissot’s Indicatrix Explained (using R)](https://mgimond.github.io/tissot/) 
 
 ## R Packages
-+ [tukeyedar](https://mgimond.github.io/tukeyedar/) Tukey inspired EDA functions
-+ [mastRmind](https://mgimond.github.io/mastRmind/) An R implementation of the 1970's Mastermind peg board game
 
-<table>
-<tr>
-<td width="90">
+<table style="border-collapse: collapse; border: none; background: transparent;">
+<tr style="border: none; background: transparent; padding: 8px;">
+<td width="90" style="border: none; background: transparent; padding: 8px;">
 
 <img src="assets/images/logo_tukeyedar.png" width="70">
 
 </td>
-<td>
+<td style="border: none; background: transparent; padding: 8px;">
 
-### tukeyedar
-
-Exploratory data analysis tools inspired by John Tukey's visual and computational approaches.
+<a href="https://mgimond.github.io/tukeyedar/"><strong>tukeyedar</strong></a><br>
+Exploratory data analysis tools inspired by John Tukey's visual and computational approaches
 
 </td>
 </tr>
 
-<tr>
-<td width="90">
+<tr style="border: none; background: transparent; padding: 8px;">
+<td width="90" style="border: none; background: transparent; padding: 8px;">
 
 <img src="assets/images/logo_mastrmind.png" width="70">
 
 </td>
-<td>
+<td style="border: none; background: transparent; padding: 8px;">
 
-### mastRmind
-
-Interactive and educational tools for teaching and exploring statistical concepts in R.
+<a href="https://mgimond.github.io/mastRmind/"><strong>mastRmind</strong></a><br>
+An R implementation of the 1970's Mastermind peg board game
 
 </td>
 </tr>
 </table>
+
+
 
 ## Miscellaneous R presentations
 + 2016 MEGIS Conference: [GIS and Spatial Analysis with R](https://mgimond.github.io/MEGUG2016/Tutorial.html)
