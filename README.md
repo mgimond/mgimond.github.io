@@ -12,6 +12,38 @@
 + [tukeyedar](https://mgimond.github.io/tukeyedar/) Tukey inspired EDA functions
 + [mastRmind](https://mgimond.github.io/mastRmind/) An R implementation of the 1970's Mastermind peg board game
 
+<table>
+<tr>
+<td width="90">
+
+<img src="assets/images/logo_tukeyedar.png" width="70">
+
+</td>
+<td>
+
+### tukeyedar
+
+Exploratory data analysis tools inspired by John Tukey's visual and computational approaches.
+
+</td>
+</tr>
+
+<tr>
+<td width="90">
+
+<img src="assets/images/logo_mastrmind.png" width="70">
+
+</td>
+<td>
+
+### mastRmind
+
+Interactive and educational tools for teaching and exploring statistical concepts in R.
+
+</td>
+</tr>
+</table>
+
 ## Miscellaneous R presentations
 + 2016 MEGIS Conference: [GIS and Spatial Analysis with R](https://mgimond.github.io/MEGUG2016/Tutorial.html)
 + 2017 MEGIS Conference: [Raster analysis in R](https://mgimond.github.io/megug2017/index.html)
